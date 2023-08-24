@@ -2,7 +2,7 @@ In WSL2 you need to use host IP to connect
 
 to get host IP
 
-`grep nameserver /etc/resolv.conf | awk '{print $2}'`
+`grep nameserver /etc/resolv.conf | awk '{print }'`
 
 then you need to allow TCP 5432 inbound Rules in 'Windows Defender Firewall with Advanced Security'
 
